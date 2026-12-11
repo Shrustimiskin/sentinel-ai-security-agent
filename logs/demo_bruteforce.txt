@@ -1,0 +1,12 @@
+2026-09-10 14:02:01 EventID:4624 Source:Microsoft-Windows-Security-Auditing An account was successfully logged on. Account Name: Shrusti Logon Type: 2
+2026-09-10 14:05:14 EventID:5379 Source:Microsoft-Windows-Security-Auditing Credential Manager credentials were read. Account Name: Shrusti
+2026-09-10 14:10:02 EventID:4625 Source:Microsoft-Windows-Security-Auditing An account failed to log on. Account Name: admin Failure Reason: Unknown user name or bad password. Workstation Name: LAPTOP-426JB2HI
+2026-09-10 14:10:03 EventID:4625 Source:Microsoft-Windows-Security-Auditing An account failed to log on. Account Name: admin Failure Reason: Unknown user name or bad password. Workstation Name: LAPTOP-426JB2HI
+2026-09-10 14:10:04 EventID:4625 Source:Microsoft-Windows-Security-Auditing An account failed to log on. Account Name: admin Failure Reason: Unknown user name or bad password. Workstation Name: LAPTOP-426JB2HI
+2026-09-10 14:10:05 EventID:4625 Source:Microsoft-Windows-Security-Auditing An account failed to log on. Account Name: admin Failure Reason: Unknown user name or bad password. Workstation Name: LAPTOP-426JB2HI
+2026-09-10 14:10:06 EventID:4625 Source:Microsoft-Windows-Security-Auditing An account failed to log on. Account Name: admin Failure Reason: Unknown user name or bad password. Workstation Name: LAPTOP-426JB2HI
+2026-09-10 14:10:07 EventID:4625 Source:Microsoft-Windows-Security-Auditing An account failed to log on. Account Name: admin Failure Reason: Unknown user name or bad password. Workstation Name: LAPTOP-426JB2HI
+2026-09-10 14:10:08 EventID:4625 Source:Microsoft-Windows-Security-Auditing An account failed to log on. Account Name: admin Failure Reason: Unknown user name or bad password. Workstation Name: LAPTOP-426JB2HI
+2026-09-10 14:10:09 EventID:4625 Source:Microsoft-Windows-Security-Auditing An account failed to log on. Account Name: admin Failure Reason: Unknown user name or bad password. Workstation Name: LAPTOP-426JB2HI
+2026-09-10 14:10:20 EventID:4798 Source:Microsoft-Windows-Security-Auditing A user's local group membership was enumerated. Account Name: SYSTEM
+2026-09-10 14:12:00 EventID:4672 Source:Microsoft-Windows-Security-Auditing Special privileges assigned to new logon. Account Name: SYSTEM

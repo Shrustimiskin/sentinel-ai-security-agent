@@ -1,0 +1,7 @@
+2026-09-10 16:30:11 EventID:4624 Source:Microsoft-Windows-Security-Auditing An account was successfully logged on. Account Name: guest Logon Type: 2
+2026-09-10 16:31:02 EventID:4663 Source:Microsoft-Windows-Security-Auditing An attempt was made to access an object. Account Name: guest Object Name: C:\Shared\passwords.txt
+2026-09-10 16:32:45 EventID:4663 Source:Microsoft-Windows-Security-Auditing An attempt was made to access an object. Account Name: guest Object Name: C:\Shared\salaries.xlsx
+2026-09-10 16:34:10 EventID:4663 Source:Microsoft-Windows-Security-Auditing An attempt was made to access an object. Account Name: guest Object Name: C:\Shared\server_config.txt
+2026-09-10 16:35:55 EventID:4663 Source:Microsoft-Windows-Security-Auditing An attempt was made to access an object. Account Name: guest Object Name: C:\Shared\client_contracts.pdf
+2026-09-10 16:40:00 EventID:4798 Source:Microsoft-Windows-Security-Auditing A user's local group membership was enumerated. Account Name: guest
+2026-09-10 16:45:00 EventID:5379 Source:Microsoft-Windows-Security-Auditing Credential Manager credentials were read. Account Name: Shrusti

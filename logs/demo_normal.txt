@@ -1,0 +1,5 @@
+2026-09-10 09:00:12 EventID:4624 Source:Microsoft-Windows-Security-Auditing An account was successfully logged on. Account Name: Shrusti Logon Type: 2
+2026-09-10 09:01:05 EventID:5379 Source:Microsoft-Windows-Security-Auditing Credential Manager credentials were read. Account Name: Shrusti
+2026-09-10 09:02:30 EventID:4798 Source:Microsoft-Windows-Security-Auditing A user's local group membership was enumerated. Account Name: SYSTEM
+2026-09-10 09:03:00 EventID:4672 Source:Microsoft-Windows-Security-Auditing Special privileges assigned to new logon. Account Name: SYSTEM
+2026-09-10 09:10:00 EventID:4624 Source:Microsoft-Windows-Security-Auditing An account was successfully logged on. Account Name: Shrusti Logon Type: 2
